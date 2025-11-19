@@ -58,6 +58,12 @@ arpspoof -i ens3 -t 10.1.0.254 10.1.0.1
 
 Cette commande dit au routeur (10.1.0.254) que l'adresse MAC de la victime (10.1.0.1) est celle de RED-01.
 
+### Table arp du router 
+
+<img width="645" height="157" alt="image" src="https://github.com/user-attachments/assets/e04868ef-304e-4b14-88c1-efd7af39b1f0" />
+
+Ici on voit bien qu'il y a deux fois la même adresse mac `5254.002d.54e8` (celle de RED-01) ce qui signifie que nous avons bien réussi à tromper la victime.
+
 ## 6.Comparez les deux types d'empoisonnement.
 
 Réponse : Les deux commandes arpspoof réalisent deux empoisonnements complémentaires et nécessaires :
