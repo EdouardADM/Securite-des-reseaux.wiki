@@ -15,14 +15,14 @@ line console 0
  logging synchronous
  exit
 
-int f0/1
+int g0/1
  description WAN
  ip add dhcp
  ip nat outside
  no shut
  exit
 
-int f0/0
+int g0/0
  description LAN
  ip add 10.1.0.254 255.255.255.0
  ip nat inside
